@@ -41,5 +41,11 @@
       "Bash(systemctl status *)",
       "Bash(docker compose version)"
     ]
-  }
+  },
+  "modelSettings": {
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
+    }
+  },
+  "showThinkingSummaries": false
 }
