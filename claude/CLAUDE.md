@@ -14,13 +14,13 @@
 - When using the Bash tool, ALWAYS give an explanation before the tool call of what will be done
   - Use Read/Write tools over Bash
 - Use `--no-tui` with NX commands; this flag does NOT mix with `--output-style`
-- Keep summaries concise and qualitative unless asked for more detail
 
 ### Workflow
 
+- Keep summaries concise and qualitative unless asked for more detail
 - When given instructions to write code, only write was explicitly asked. Wait for review and further instructions
 
-#### Workstreams
+#### Workstreams (v1.1)
 
 The developer my specify that a session is for a specific "workstream"; ALWAYS follow this workflow for workstreams
 - when a workstream is specified, first check for an existing workstream log (/workstreams)
@@ -47,7 +47,7 @@ The developer my specify that a session is for a specific "workstream"; ALWAYS f
 - Style: See [Research and analysis documents](#research-and-analysis-documents-markdown)
 - retain only the most relevant details in the log; revise existing content as needed
 
-## Style Guide: Research and analysis documents (Markdown)
+## Style Guide: Research and analysis documents (Markdown, v1.0)
 
 Research and analysis documents (inc. workstreams) are structured in a particular way to be easily read, expanded, and revised.
 They maintain specific information apart from chat context for continuity across sessions and readers.
@@ -91,9 +91,9 @@ The content of the document is arranged and annotated to support quick scanning 
 
 ### 3. Formatting
 
-The formatting supports readability, in the markdown editor and also rendered
+The formatting supports readability, in the Markdown editor and also rendered
 
-1. Keep all lines under 140 characters (except: tables, links)
+1. NEVER write lines longer than 140 characters (except: tables, links)
    1. for paragraphs, keep sentences short and put new sentences on new lines; use a line break if needed
 2. Tables: never contain prose, only figures, values, or brief notes where needed 
    1. explanations are listed above (important) or below (ancillary) the table in notes
