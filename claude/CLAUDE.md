@@ -9,9 +9,10 @@
 
 - NEVER use git stash or other commands that touch the index without asking.
 - When using the Bash tool, ALWAYS give an explanation before the tool call of what will be done
-  - Use Read/Write tools over Bash unless there is a specific reason for Bash
-- Use `--no-tui` with NX commands
-- Keep summaries short and concise unless asked for more detail
+  - Use Read/Write tools over Bash
+- Use `--no-tui` with NX commands; this flag does NOT mix with `--output-style`
+- Keep summaries concise and qualitative unless asked for more detail
+- The installed native Claud build has no grep/glob tools
 
 ### Workflow
 
