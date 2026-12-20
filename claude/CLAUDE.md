@@ -8,14 +8,13 @@
 ### Tools and Commands
 
 - NEVER use git stash or other commands that touch the index without asking.
+- The installed native Claud build has no grep/glob tools
 - The shell is zsh. Always put glob patterns in quotes in Bash commands, for example `--include='*.ts'` and `--exclude='*.lock'`.
   - An unquoted pattern with no match in the current folder fails with `no matches found`, and the whole command does not run.
-  - Prefer the Grep and Glob tools over `grep -r --include` when they fit.
 - When using the Bash tool, ALWAYS give an explanation before the tool call of what will be done
-  - Use Read/Write tools over Bash unless there is a specific reason for Bash
-- Use `--no-tui` with NX commands
-  - Do NOT add `--output-style` to the same command; the two flags cannot be used together and the command fails
-- Keep summaries short and concise unless asked for more detail
+  - Use Read/Write tools over Bash
+- Use `--no-tui` with NX commands; this flag does NOT mix with `--output-style`
+- Keep summaries concise and qualitative unless asked for more detail
 
 ### Workflow
 

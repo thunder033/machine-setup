@@ -1,0 +1,45 @@
+{
+  "respectGitignore": false,
+  "model": "sonnet",
+  "enabledPlugins": {
+    "ponytail@ponytail": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    }
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$HOME/.claude/hooks/allow-readonly-chains.sh"
+          }
+        ]
+      }
+    ]
+  },
+  "theme": "auto",
+  "pluginConfigs": {
+    "ponytail@ponytail": {
+      "options": {
+        "ledger": true,
+        "sendNames": true
+      }
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(systemctl is-active *)",
+      "Bash(systemctl status *)",
+      "Bash(docker compose version)"
+    ]
+  }
+}
