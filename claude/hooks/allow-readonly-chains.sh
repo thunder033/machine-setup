@@ -25,7 +25,12 @@ while IFS= read -r seg; do
     git)
       shift
       [ "$1" = "-C" ] && shift 2
-      case "$1" in status|diff|log|show|rev-parse|ls-files|branch|blame) ;; *) ok=0 ;; esac ;;
+      case "$1" in
+        status|diff|log|show|rev-parse|ls-files|blame) ;;
+        # branch only lists with these flags; a name, -D or -m would create, delete or rename
+        branch) shift; for a; do case "$a" in -a|-r|-v|-vv|--all|--remotes|--list|--show-current) ;; *) ok=0 ;; esac; done ;;
+        *) ok=0 ;;
+      esac ;;
     *) ok=0 ;;
   esac
 done <<EOF
