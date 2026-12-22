@@ -36,10 +36,13 @@
   },
   "permissions": {
     "allow": [
+      "Read(~/.claude/**)",
       "Bash(npm test)",
       "Bash(systemctl is-active *)",
       "Bash(systemctl status *)",
-      "Bash(docker compose version)"
+      "Bash(docker compose version)",
+      "Bash(~/.claude/scripts/it.sh *)",
+      "Bash(/Users/grozmarynowycz/.claude/scripts/it.sh *)"
     ]
   },
   "modelSettings": {
